@@ -1,1 +1,1 @@
-Welcome to the larsoft wiki!
+Links to LArSoft documentation can be found at https://larsoft.github.io
